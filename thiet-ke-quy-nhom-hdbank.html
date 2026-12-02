@@ -20,11 +20,11 @@
   .switch button b{display:block;font-size:15px}
   .switch button small{color:var(--muted)}
   .switch button.active{border-color:var(--c);box-shadow:0 0 0 3px color-mix(in srgb,var(--c) 18%,transparent)}
-  .switch button[data-bank="tcb"]{--c:#b91c2b}
+  .switch button[data-bank="tcb"]{--c:#0b4ea2}
   .switch button[data-bank="hdb"]{--c:#0b4ea2}
   .bank{display:none;--brand:#0f766e;--brand-soft:#e6f6f4}
   .bank.active{display:block}
-  .bank[data-bank="tcb"]{--brand:#b91c2b;--brand-soft:#fde8ea}
+  .bank[data-bank="tcb"]{--brand:#0b4ea2;--brand-soft:#e3edfa}
   .bank[data-bank="hdb"]{--brand:#0b4ea2;--brand-soft:#e3edfa}
   nav.tabs{display:flex;gap:6px;padding:12px 32px 0;position:sticky;top:0;z-index:5;background:var(--bg);flex-wrap:wrap;border-bottom:1px solid var(--line)}
   nav.tabs button{border:0;background:transparent;padding:12px 16px;font-size:14px;color:var(--muted);cursor:pointer;border-bottom:3px solid transparent;font-weight:600}
@@ -119,6 +119,7 @@
   <h1>Thiết kế giao diện Quỹ nhóm - HDBank</h1>
   <p>Mục 2.4 theo giải pháp ở mục 2.2.2.2: công khai điều khoản, hạn mức nhiều lớp, kiểm tra chéo khi rút quỹ và quyết toán khi xóa thành viên. Bản mẫu để trình bày ý tưởng, chưa phải tính năng đang vận hành.</p>
 </header>
+<p class="disclaimer" style="margin:0;padding:10px 32px;background:#fff7e6;color:#7a4b00;font-size:13px;border-bottom:1px solid #f1dcae">Bản mẫu thiết kế cho đồ án, không phải sản phẩm chính thức của ngân hàng.</p>
 <!-- =========================== HDBANK =========================== -->
 <div class="bank active" data-bank="hdb" id="bank-hdb">
   <nav class="tabs">
